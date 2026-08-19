@@ -1,0 +1,23 @@
+# Maxfiy ma'lumotlar
+*.pfx
+*.p12
+*.key
+*.crt
+*.cer
+
+# Hash fayllar
+hashes.txt
+all_hashes.txt
+
+# Wordlist
+wordlist.txt
+*.wordlist
+
+# Vaqtinchalik fayllar
+*.tmp
+*.log
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
